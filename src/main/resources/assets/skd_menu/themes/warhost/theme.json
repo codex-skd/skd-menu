@@ -1,0 +1,102 @@
+{
+  "id": "warhost",
+  "name": "Warhost",
+  "palette": {
+    "accent": "#e0903a",
+    "accentBright": "#ffb866",
+    "accentDeep": "#8a4b1c",
+    "glow": "#ff7a2e",
+    "glowDark": "#5a2410",
+    "glowDeep": "#c4501a",
+    "text": "#f4ebe0",
+    "textDim": "#cdbfae",
+    "textMuted": "#8f8271",
+    "panel": "#1f1815",
+    "panelDeep": "#130e0c",
+    "panelBorder": "#8a4b1c",
+    "buttonNormal": "#2a1f1a",
+    "buttonHover": "#3d2a20",
+    "buttonPressed": "#15100d",
+    "buttonDisabled": "#1f1815",
+    "amber": "#ffc46b"
+  },
+  "background": {
+    "type": "image",
+    "image": "skd_menu:textures/gui/bg_warhost.png",
+    "fit": "cover",
+    "effect": {
+      "type": "zoom",
+      "durationMs": 20000,
+      "minScale": 1.0,
+      "maxScale": 1.15
+    },
+    "overlay": "#33000000",
+    "pauseAlpha": 0.25
+  },
+  "logos": {
+    "topLeft": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_left_default.png",
+      "x": 2,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    },
+    "topRight": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_right_default.png",
+      "x": -1,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    }
+  },
+  "buttons": {
+    "sprites": {
+      "normal": "",
+      "hover": "",
+      "pressed": "",
+      "disabled": ""
+    },
+    "nineSlice": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "textColor": "",
+    "hoverGlow": true
+  },
+  "panels": {
+    "sprite": "",
+    "nineSlice": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "fillColor": "",
+    "borderColor": ""
+  },
+  "screens": {
+    "title": true,
+    "options": true,
+    "singleplayer": true,
+    "multiplayer": true,
+    "pause": true,
+    "other": true
+  },
+  "music": {
+    "tracks": [
+      "skd_menu:music.warhost.dawn"
+    ],
+    "volume": 1.0,
+    "screens": [
+      "title",
+      "options",
+      "singleplayer",
+      "multiplayer",
+      "other"
+    ]
+  }
+}

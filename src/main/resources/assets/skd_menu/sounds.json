@@ -1,0 +1,34 @@
+{
+  "music.exploration.mystic": {
+    "sounds": [
+      {
+        "name": "skd_menu:music/exploration_mystic",
+        "stream": true
+      }
+    ]
+  },
+  "music.majestic.night": {
+    "sounds": [
+      {
+        "name": "skd_menu:music/majestic_night",
+        "stream": true
+      }
+    ]
+  },
+  "music.warhost.dawn": {
+    "sounds": [
+      {
+        "name": "skd_menu:music/warhost_dawn",
+        "stream": true
+      }
+    ]
+  },
+  "music.enchantventure.dream": {
+    "sounds": [
+      {
+        "name": "skd_menu:music/enchantventure_dream",
+        "stream": true
+      }
+    ]
+  }
+}

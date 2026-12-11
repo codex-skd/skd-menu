@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "com.skd.menu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractButtonMixin",
+    "AbstractSliderButtonMixin",
+    "EditBoxMixin",
+    "KeyBindsCategoryEntryAccessor",
+    "KeyBindsKeyEntryAccessor",
+    "KeyBindsListMixin",
+    "KeyBindsScreenMixin",
+    "LoadingOverlayMixin",
+    "ScreenInvoker",
+    "ScreenMixin",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

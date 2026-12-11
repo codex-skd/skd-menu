@@ -1,0 +1,102 @@
+{
+  "id": "exploration",
+  "name": "Exploration",
+  "palette": {
+    "accent": "#d9a441",
+    "accentBright": "#e8c06a",
+    "accentDeep": "#a87b2e",
+    "glow": "#2dd4bf",
+    "glowDark": "#0b5c56",
+    "glowDeep": "#0e8f86",
+    "text": "#f2ead7",
+    "textDim": "#c9bd9e",
+    "textMuted": "#8f866f",
+    "panel": "#211e18",
+    "panelDeep": "#171410",
+    "panelBorder": "#a87b2e",
+    "buttonNormal": "#26221a",
+    "buttonHover": "#302a20",
+    "buttonPressed": "#141210",
+    "buttonDisabled": "#1c1a16",
+    "amber": "#ffb35c"
+  },
+  "background": {
+    "type": "image",
+    "image": "skd_menu:textures/gui/bg_exploration.png",
+    "fit": "cover",
+    "effect": {
+      "type": "zoom",
+      "durationMs": 20000,
+      "minScale": 1.0,
+      "maxScale": 1.15
+    },
+    "overlay": "#33000000",
+    "pauseAlpha": 0.25
+  },
+  "logos": {
+    "topLeft": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_left_default.png",
+      "x": 2,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    },
+    "topRight": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_right_default.png",
+      "x": -1,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    }
+  },
+  "buttons": {
+    "sprites": {
+      "normal": "",
+      "hover": "",
+      "pressed": "",
+      "disabled": ""
+    },
+    "nineSlice": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "textColor": "",
+    "hoverGlow": true
+  },
+  "panels": {
+    "sprite": "",
+    "nineSlice": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "fillColor": "",
+    "borderColor": ""
+  },
+  "screens": {
+    "title": true,
+    "options": true,
+    "singleplayer": true,
+    "multiplayer": true,
+    "pause": true,
+    "other": true
+  },
+  "music": {
+    "tracks": [
+      "skd_menu:music.exploration.mystic"
+    ],
+    "volume": 1.0,
+    "screens": [
+      "title",
+      "options",
+      "singleplayer",
+      "multiplayer",
+      "other"
+    ]
+  }
+}
