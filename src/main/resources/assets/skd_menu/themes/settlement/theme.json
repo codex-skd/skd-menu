@@ -1,0 +1,100 @@
+{
+  "id": "settlement",
+  "name": "Settlement",
+  "palette": {
+    "accent": "#e0a84a",
+    "accentBright": "#f3cf7a",
+    "accentDeep": "#8a5f22",
+    "glow": "#7fb446",
+    "glowDark": "#2f4a1c",
+    "glowDeep": "#5a8a30",
+    "text": "#f1e8d2",
+    "textDim": "#cfc4a8",
+    "textMuted": "#8f866f",
+    "panel": "#262523",
+    "panelDeep": "#171614",
+    "panelBorder": "#6b4727",
+    "buttonNormal": "#3a3834",
+    "buttonHover": "#4a463f",
+    "buttonPressed": "#1e1d1b",
+    "buttonDisabled": "#262523",
+    "amber": "#ffc46b"
+  },
+  "background": {
+    "type": "image",
+    "image": "skd_menu:textures/gui/bg_settlement.png",
+    "fit": "cover",
+    "effect": {
+      "type": "zoom",
+      "durationMs": 20000,
+      "minScale": 1.0,
+      "maxScale": 1.15
+    },
+    "overlay": "#44000000",
+    "pauseAlpha": 0.25
+  },
+  "logos": {
+    "topLeft": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_left_default.png",
+      "x": 2,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    },
+    "topRight": {
+      "enabled": true,
+      "image": "skd_menu:textures/gui/logo_top_right_default.png",
+      "x": -1,
+      "y": 3,
+      "width": -1,
+      "height": 48
+    }
+  },
+  "buttons": {
+    "sprites": {
+      "normal": "skd_menu:textures/gui/settlement_button.png",
+      "hover": "skd_menu:textures/gui/settlement_button_hover.png",
+      "pressed": "skd_menu:textures/gui/settlement_button_pressed.png",
+      "disabled": "skd_menu:textures/gui/settlement_button_disabled.png"
+    },
+    "nineSlice": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "textColor": "",
+    "hoverGlow": true
+  },
+  "panels": {
+    "sprite": "skd_menu:textures/gui/settlement_panel.png",
+    "nineSlice": {
+      "left": 6,
+      "top": 6,
+      "right": 6,
+      "bottom": 6
+    },
+    "fillColor": "",
+    "borderColor": ""
+  },
+  "screens": {
+    "title": true,
+    "options": true,
+    "singleplayer": true,
+    "multiplayer": true,
+    "pause": true,
+    "other": true
+  },
+  "music": {
+    "tracks": [],
+    "volume": 1.0,
+    "screens": [
+      "title",
+      "options",
+      "singleplayer",
+      "multiplayer",
+      "other"
+    ]
+  }
+}
